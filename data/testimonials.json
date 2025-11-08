@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Jennifer Thompson",
+    "role": "Homeowner",
+    "project": "Modern Suburban Oasis",
+    "quote": "GreenScapes Pro transformed our backyard beyond our wildest dreams. Their design expertise and attention to sustainability made the process smooth and the results absolutely stunning.",
+    "rating": 5
+  },
+  {
+    "id": 2,
+    "name": "David Chen",
+    "role": "Condo Association President",
+    "project": "Urban Rooftop Garden",
+    "quote": "Working with GreenScapes Pro on our rooftop garden was a pleasure. They handled all the technical challenges of weight restrictions and exposure while creating a beautiful space our residents love.",
+    "rating": 5
+  },
+  {
+    "id": 3,
+    "name": "Sarah Martinez",
+    "role": "VP of Facilities",
+    "project": "Tech Campus Landscape",
+    "quote": "The sustainable landscape GreenScapes Pro designed for our campus perfectly reflects our company values. It's become an integral part of our workplace culture and we're proud to showcase it.",
+    "rating": 5
+  },
+  {
+    "id": 4,
+    "name": "Robert Chen",
+    "role": "Homeowner",
+    "project": "Drought-Tolerant Frontyard",
+    "quote": "We were nervous about removing our lawn, but the xeriscape design is beautiful and our water bill dropped by 75%. We spend almost no time on maintenance now.",
+    "rating": 5
+  },
+  {
+    "id": 5,
+    "name": "Patricia Williams",
+    "role": "Homeowner",
+    "project": "Historic Cottage Garden",
+    "quote": "GreenScapes Pro brought our historic cottage garden back to life with period-appropriate plantings and wonderful attention to detail. It's everything we hoped for and more.",
+    "rating": 5
+  },
+  {
+    "id": 6,
+    "name": "Michael Foster",
+    "role": "Homeowner",
+    "project": "Shaded Woodland Garden",
+    "quote": "Our shaded backyard went from barren to breathtaking. The woodland garden feels like our own private forest. The team at GreenScapes Pro are true artists and professionals.",
+    "rating": 5
+  }
+]

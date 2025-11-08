@@ -1,0 +1,182 @@
+[
+  {
+    "id": "landscape-design",
+    "title": "Landscape Design",
+    "description": "Transform your outdoor space with custom landscape designs that blend beauty, functionality, and sustainability.",
+    "overview": "Our landscape design service begins with understanding your vision and your property's unique characteristics. We create comprehensive plans that consider aesthetics, local climate, soil conditions, and your lifestyle needs. From conceptual sketches to detailed installation plans, we guide you through every step of the design process.",
+    "image": "/images/project-1.jpg",
+    "imageAlt": "Beautiful custom landscape design with native plants and stone pathways",
+    "benefits": [
+      "Personalized designs tailored to your style and needs",
+      "Increased property value and curb appeal",
+      "Sustainable plant selections for long-term success",
+      "Detailed 3D renderings and plans"
+    ],
+    "process": [
+      {
+        "title": "Consultation & Site Analysis",
+        "description": "We meet with you to understand your goals and assess your property's conditions, including sun exposure, drainage, and existing features."
+      },
+      {
+        "title": "Concept Development",
+        "description": "Our designers create initial concepts with plant palettes, hardscape elements, and layout options for your review."
+      },
+      {
+        "title": "Final Design & Installation Plan",
+        "description": "We refine the design based on your feedback and produce detailed plans with specifications for installation."
+      }
+    ],
+    "timeline": "2-4 weeks",
+    "startingPrice": "$1,500"
+  },
+  {
+    "id": "landscape-installation",
+    "title": "Landscape Installation",
+    "description": "Professional installation services bringing your landscape design to life with quality craftsmanship.",
+    "overview": "Our experienced installation team transforms designs into reality. We handle everything from soil preparation and grading to planting and mulching. Every project is managed with attention to detail, ensuring plants are positioned correctly and hardscape elements are installed to last.",
+    "image": "/images/project-2.jpg",
+    "imageAlt": "Professional landscape installation with new plantings and garden beds",
+    "benefits": [
+      "Skilled craftsmen with years of experience",
+      "High-quality plants from trusted nurseries",
+      "Proper soil preparation and amendments",
+      "Warranty on plant materials and workmanship"
+    ],
+    "process": [
+      {
+        "title": "Site Preparation",
+        "description": "We prepare the site by clearing debris, grading as needed, and amending soil to create optimal growing conditions."
+      },
+      {
+        "title": "Installation",
+        "description": "Our team installs hardscape features first, followed by planting trees, shrubs, perennials, and groundcovers according to the design plan."
+      },
+      {
+        "title": "Finishing Touches",
+        "description": "We add mulch, edge beds, and ensure proper watering systems are in place. We conduct a final walkthrough to ensure your satisfaction."
+      }
+    ],
+    "timeline": "1-3 weeks",
+    "startingPrice": "$3,500"
+  },
+  {
+    "id": "hardscaping",
+    "title": "Hardscaping & Patios",
+    "description": "Create stunning outdoor living spaces with custom hardscape features including patios, walkways, and retaining walls.",
+    "overview": "Hardscaping adds structure and functionality to your landscape. Whether you need a new patio for entertaining, a walkway to guide visitors, or retaining walls to manage slopes, our team delivers durable, beautiful solutions. We work with various materials including natural stone, pavers, and concrete to match your aesthetic preferences.",
+    "image": "/images/project-3.jpg",
+    "imageAlt": "Custom stone patio with fire pit and outdoor seating area",
+    "benefits": [
+      "Extends your living space outdoors",
+      "Durable materials built to last decades",
+      "Increases property value significantly",
+      "Low maintenance compared to traditional landscaping"
+    ],
+    "process": [
+      {
+        "title": "Design & Planning",
+        "description": "We collaborate on design, select materials, and create detailed plans including proper drainage and base preparation."
+      },
+      {
+        "title": "Excavation & Base Preparation",
+        "description": "We excavate to proper depth, install base materials, and ensure proper compaction and grading for longevity."
+      },
+      {
+        "title": "Installation & Sealing",
+        "description": "We install your chosen materials with precision, ensuring level surfaces and proper jointing. We apply sealant for protection."
+      }
+    ],
+    "timeline": "2-4 weeks",
+    "startingPrice": "$5,000"
+  },
+  {
+    "id": "irrigation",
+    "title": "Irrigation Systems",
+    "description": "Efficient, automated irrigation systems that conserve water while keeping your landscape healthy and vibrant.",
+    "overview": "A properly designed irrigation system is essential for landscape health and water conservation. We install smart irrigation systems with zone controls, rain sensors, and water-efficient sprinkler heads. Our systems can be controlled via smartphone apps, allowing you to adjust watering schedules based on weather and season.",
+    "image": "/images/project-4.jpg",
+    "imageAlt": "Modern irrigation system with smart controllers and efficient sprinkler heads",
+    "benefits": [
+      "Reduce water waste by up to 50%",
+      "Automated scheduling saves time",
+      "Smart controllers adjust for weather",
+      "Healthier plants with consistent watering"
+    ],
+    "process": [
+      {
+        "title": "System Design",
+        "description": "We map your property, identify zones based on plant needs and sun exposure, and design an efficient layout."
+      },
+      {
+        "title": "Installation",
+        "description": "Our certified technicians install mainlines, valves, sprinkler heads, and controllers with minimal landscape disruption."
+      },
+      {
+        "title": "Programming & Testing",
+        "description": "We program zones for optimal watering, test all components, and train you on system operation and adjustments."
+      }
+    ],
+    "timeline": "3-5 days",
+    "startingPrice": "$2,500"
+  },
+  {
+    "id": "outdoor-lighting",
+    "title": "Outdoor Lighting",
+    "description": "Enhance safety, security, and ambiance with professionally designed landscape lighting systems.",
+    "overview": "Outdoor lighting transforms your landscape after dark, highlighting architectural features, illuminating pathways, and creating inviting outdoor spaces. We use energy-efficient LED fixtures with smart controls, allowing you to customize lighting scenes and schedules. Our designs balance aesthetics with functionality.",
+    "image": "/images/project-5.jpg",
+    "imageAlt": "Elegant outdoor lighting illuminating garden paths and landscape features",
+    "benefits": [
+      "Enhanced safety and security",
+      "Extended outdoor enjoyment after dark",
+      "Highlights landscape features and architecture",
+      "Energy-efficient LED technology"
+    ],
+    "process": [
+      {
+        "title": "Lighting Design",
+        "description": "We conduct a nighttime site visit, identify key features to highlight, and create a comprehensive lighting plan."
+      },
+      {
+        "title": "Installation",
+        "description": "We install transformers, run low-voltage wiring, and position fixtures to achieve optimal lighting effects."
+      },
+      {
+        "title": "Adjustment & Programming",
+        "description": "We fine-tune fixture positions, program timers and scenes, and demonstrate system controls to you."
+      }
+    ],
+    "timeline": "2-3 days",
+    "startingPrice": "$1,800"
+  },
+  {
+    "id": "maintenance",
+    "title": "Garden Maintenance",
+    "description": "Comprehensive landscape maintenance services to keep your outdoor spaces looking their best year-round.",
+    "overview": "Regular maintenance is key to a thriving landscape. Our maintenance programs include mowing, pruning, fertilization, pest management, seasonal cleanups, and more. We offer flexible service plans tailored to your landscape's needs and your budget, from weekly visits to seasonal services.",
+    "image": "/images/project-6.jpg",
+    "imageAlt": "Well-maintained garden with trimmed hedges and healthy plantings",
+    "benefits": [
+      "Professional care extends plant life",
+      "Consistent maintenance prevents costly problems",
+      "Flexible service plans to fit your budget",
+      "Eco-friendly products and practices"
+    ],
+    "process": [
+      {
+        "title": "Initial Assessment",
+        "description": "We evaluate your landscape's current condition and discuss your maintenance goals and preferences."
+      },
+      {
+        "title": "Custom Plan Creation",
+        "description": "We design a maintenance schedule that addresses your landscape's specific needs throughout the seasons."
+      },
+      {
+        "title": "Ongoing Service",
+        "description": "Our trained crew performs scheduled services, documenting work and communicating any issues or recommendations."
+      }
+    ],
+    "timeline": "Ongoing",
+    "startingPrice": "$150/month"
+  }
+]

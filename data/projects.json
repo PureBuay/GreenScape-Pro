@@ -1,0 +1,248 @@
+[
+  {
+    "id": "modern-suburban-oasis",
+    "slug": "modern-suburban-oasis",
+    "title": "Modern Suburban Oasis",
+    "description": "Complete backyard transformation featuring custom patio, outdoor kitchen, and native plant garden.",
+    "image": "/images/project-1.jpg",
+    "imageAlt": "Modern backyard with stone patio, outdoor kitchen, and lush native plantings",
+    "tags": ["residential", "hardscaping"],
+    "featured": true,
+    "stats": {
+      "squareFeet": "2,500 sq ft",
+      "timeline": "6 weeks",
+      "budget": "$$$",
+      "satisfaction": "5/5"
+    },
+    "caseStudy": {
+      "problem": "The homeowners had a neglected backyard with poor drainage, a dated concrete patio, and no functional outdoor living space. They wanted to create an entertaining area that felt like a natural extension of their home while being low-maintenance and eco-friendly.",
+      "approach": "We designed a multi-level space with a custom flagstone patio, built-in seating, and an outdoor kitchen area. We addressed drainage issues with French drains and rain gardens. The planting plan featured drought-tolerant natives that attract pollinators and require minimal water. We incorporated landscape lighting to extend usability into the evening.",
+      "results": "The transformation exceeded the clients' expectations. The new outdoor space has become their favorite area of the home, used for daily meals and regular entertaining. Water usage decreased by 40% compared to their previous landscape, and they've reported increased bird and butterfly activity.",
+      "outcomes": [
+        "Increased usable outdoor living space by 300%",
+        "Reduced water consumption by 40%",
+        "Property value increased by estimated $35,000",
+        "Eliminated standing water and drainage issues"
+      ],
+      "testimonial": {
+        "quote": "GreenScapes Pro turned our forgotten backyard into our favorite room of the house. The attention to detail and commitment to sustainability was impressive. We couldn't be happier!",
+        "author": "Jennifer & Mark Thompson",
+        "role": "Homeowners"
+      },
+      "beforeAfter": {
+        "before": "/images/project-1.jpg",
+        "after": "/images/project-2.jpg"
+      }
+    },
+    "gallery": [
+      { "url": "/images/project-1.jpg", "alt": "Patio overview with outdoor kitchen" },
+      { "url": "/images/project-2.jpg", "alt": "Native plant garden with stone pathway" },
+      { "url": "/images/project-3.jpg", "alt": "Evening lighting showcasing the space" }
+    ]
+  },
+  {
+    "id": "urban-rooftop-garden",
+    "slug": "urban-rooftop-garden",
+    "title": "Urban Rooftop Garden",
+    "description": "Stunning rooftop transformation with container gardens, vertical plantings, and sustainable design.",
+    "image": "/images/project-2.jpg",
+    "imageAlt": "Lush rooftop garden with container plantings and city skyline view",
+    "tags": ["commercial", "residential"],
+    "featured": true,
+    "stats": {
+      "squareFeet": "1,200 sq ft",
+      "timeline": "4 weeks",
+      "budget": "$$",
+      "satisfaction": "5/5"
+    },
+    "caseStudy": {
+      "problem": "This downtown condo building had an underutilized rooftop space that was just concrete and mechanical equipment. The condo association wanted to create a green space for residents while managing weight restrictions and harsh rooftop conditions.",
+      "approach": "We designed a lightweight container garden system using custom-built planters and vertical living walls. We selected wind-tolerant, heat-resistant plants and installed a drip irrigation system. We created intimate seating areas with pergolas for shade and incorporated native grasses and perennials that thrive in exposed conditions.",
+      "results": "The rooftop garden has become a beloved amenity for residents, increasing property values and community engagement. The green space helps insulate the building, reducing cooling costs. The project won recognition from the local green building council for sustainable urban design.",
+      "outcomes": [
+        "Created 1,200 sq ft of new green space",
+        "Reduced building cooling costs by 15%",
+        "Increased resident satisfaction scores by 35%",
+        "Won City Sustainable Design Award 2024"
+      ],
+      "testimonial": {
+        "quote": "This rooftop garden has transformed our building. Residents love having this peaceful retreat in the heart of the city. GreenScapes Pro handled all the technical challenges brilliantly.",
+        "author": "David Chen",
+        "role": "Condo Association President"
+      },
+      "beforeAfter": {
+        "before": "/images/project-2.jpg",
+        "after": "/images/project-3.jpg"
+      }
+    },
+    "gallery": [
+      { "url": "/images/project-2.jpg", "alt": "Rooftop garden overview" },
+      { "url": "/images/project-3.jpg", "alt": "Seating area with plantings" },
+      { "url": "/images/project-4.jpg", "alt": "Vertical living wall feature" }
+    ]
+  },
+  {
+    "id": "commercial-office-campus",
+    "slug": "commercial-office-campus",
+    "title": "Tech Campus Landscape",
+    "description": "Sustainable landscape design for 5-acre corporate campus with rain gardens and native plantings.",
+    "image": "/images/project-3.jpg",
+    "imageAlt": "Modern corporate campus with sustainable landscaping and outdoor meeting spaces",
+    "tags": ["commercial"],
+    "featured": true,
+    "stats": {
+      "squareFeet": "217,800 sq ft",
+      "timeline": "12 weeks",
+      "budget": "$$$$",
+      "satisfaction": "5/5"
+    },
+    "caseStudy": {
+      "problem": "A growing tech company needed to landscape their new 5-acre campus. They wanted a sustainable design that reflected their environmental values, provided outdoor spaces for employees, and met strict stormwater management requirements.",
+      "approach": "We created a comprehensive landscape plan featuring bioswales and rain gardens to manage stormwater naturally. We designed outdoor collaboration spaces, walking paths, and a courtyard with a water feature. The plant palette consisted of 90% native species requiring minimal irrigation once established. We installed a smart irrigation system tied to weather data.",
+      "results": "The project achieved LEED Gold certification and has become a showcase for sustainable commercial landscaping. Employee satisfaction surveys showed increased happiness with the outdoor spaces. The company reports using the outdoor areas for meetings and breaks regularly, contributing to productivity and wellness.",
+      "outcomes": [
+        "Achieved LEED Gold certification",
+        "Manages 100% of stormwater on-site naturally",
+        "Reduced irrigation needs by 60% compared to conventional landscaping",
+        "Created 15+ outdoor meeting and break areas"
+      ],
+      "testimonial": {
+        "quote": "GreenScapes Pro delivered a landscape that perfectly embodies our company values. The outdoor spaces have become integral to our workplace culture, and we're proud to showcase this sustainable design to clients and partners.",
+        "author": "Sarah Martinez",
+        "role": "VP of Facilities, TechFlow Inc."
+      },
+      "beforeAfter": {
+        "before": "/images/project-3.jpg",
+        "after": "/images/project-4.jpg"
+      }
+    },
+    "gallery": [
+      { "url": "/images/project-3.jpg", "alt": "Campus entrance with native plantings" },
+      { "url": "/images/project-4.jpg", "alt": "Rain garden and bioswale system" },
+      { "url": "/images/project-5.jpg", "alt": "Outdoor collaboration space" }
+    ]
+  },
+  {
+    "id": "cottage-garden-restoration",
+    "slug": "cottage-garden-restoration",
+    "title": "Historic Cottage Garden",
+    "description": "Restoration and enhancement of a 1920s cottage garden with period-appropriate plantings.",
+    "image": "/images/project-4.jpg",
+    "imageAlt": "Charming cottage garden with perennial borders and vintage elements",
+    "tags": ["residential"],
+    "featured": false,
+    "stats": {
+      "squareFeet": "3,000 sq ft",
+      "timeline": "8 weeks",
+      "budget": "$$",
+      "satisfaction": "5/5"
+    },
+    "caseStudy": {
+      "problem": "The owners of a historic 1920s cottage wanted to restore the overgrown garden to reflect the home's original character while making it functional for modern living. The site had mature trees but lacked structure and many plants were invasive species.",
+      "approach": "We researched period-appropriate plants and design styles, creating a cottage garden plan with winding pathways, mixed perennial borders, and a vegetable garden. We preserved mature specimen trees, removed invasives, and added vintage-style hardscape elements including a brick pathway and arbor. We incorporated herbs and cutting flowers as would have been typical of the era.",
+      "results": "The garden now authentically reflects the home's 1920s heritage while providing modern functionality. The clients enjoy fresh flowers, herbs, and vegetables from their garden. The project was featured in the local historic preservation society's garden tour.",
+      "outcomes": [
+        "Removed 2,000 sq ft of invasive species",
+        "Planted 50+ period-appropriate perennials and shrubs",
+        "Created functional herb and vegetable garden",
+        "Featured on Historic Garden Tour 2024"
+      ],
+      "testimonial": {
+        "quote": "GreenScapes Pro understood our vision perfectly. They brought our cottage garden back to life in a way that honors its history while being practical for our family. We love spending time in our garden now.",
+        "author": "Patricia Williams",
+        "role": "Homeowner"
+      },
+      "beforeAfter": {
+        "before": "/images/project-4.jpg",
+        "after": "/images/project-5.jpg"
+      }
+    },
+    "gallery": [
+      { "url": "/images/project-4.jpg", "alt": "Perennial border in full bloom" },
+      { "url": "/images/project-5.jpg", "alt": "Brick pathway through garden" },
+      { "url": "/images/project-6.jpg", "alt": "Vegetable and herb garden area" }
+    ]
+  },
+  {
+    "id": "low-maintenance-xeriscaping",
+    "slug": "low-maintenance-xeriscaping",
+    "title": "Drought-Tolerant Frontyard",
+    "description": "Beautiful xeriscape design replacing water-hungry lawn with stunning drought-tolerant landscape.",
+    "image": "/images/project-5.jpg",
+    "imageAlt": "Colorful xeriscape garden with ornamental grasses and succulents",
+    "tags": ["residential", "maintenance"],
+    "featured": false,
+    "stats": {
+      "squareFeet": "1,800 sq ft",
+      "timeline": "3 weeks",
+      "budget": "$",
+      "satisfaction": "5/5"
+    },
+    "caseStudy": {
+      "problem": "The homeowners were frustrated with high water bills and constant lawn maintenance. They wanted an attractive, low-maintenance landscape that would conserve water and look good year-round without sacrificing curb appeal.",
+      "approach": "We removed the front lawn and designed a xeriscape featuring ornamental grasses, succulents, and flowering perennials in complementary colors. We incorporated decorative rock mulch, created berms for visual interest, and added a dry creek bed for drainage and aesthetics. We selected plants that provide color and texture across all seasons.",
+      "results": "The transformation dramatically reduced water usage and maintenance time while increasing visual appeal. Neighbors have complimented the design, and two other homes on the street have since converted to xeriscape. The clients report spending 90% less time on yard work.",
+      "outcomes": [
+        "Reduced water usage by 75%",
+        "Eliminated weekly mowing and maintenance",
+        "Saved approximately $1,200 annually on water and maintenance",
+        "Inspired three neighboring properties to convert to xeriscape"
+      ],
+      "testimonial": {
+        "quote": "We were nervous about removing our lawn, but the results are stunning. Our water bill dropped immediately, and we no longer spend weekends mowing. The garden looks beautiful year-round with almost no effort.",
+        "author": "Robert & Lisa Chen",
+        "role": "Homeowners"
+      },
+      "beforeAfter": {
+        "before": "/images/project-5.jpg",
+        "after": "/images/project-6.jpg"
+      }
+    },
+    "gallery": [
+      { "url": "/images/project-5.jpg", "alt": "Xeriscape frontyard with ornamental grasses" },
+      { "url": "/images/project-6.jpg", "alt": "Succulent and stone garden detail" },
+      { "url": "/images/project-1.jpg", "alt": "Dry creek bed feature" }
+    ]
+  },
+  {
+    "id": "woodland-shade-garden",
+    "slug": "woodland-shade-garden",
+    "title": "Shaded Woodland Garden",
+    "description": "Naturalistic shade garden design working with existing mature trees and challenging site conditions.",
+    "image": "/images/project-6.jpg",
+    "imageAlt": "Shaded garden with ferns, hostas, and naturalistic plantings under tree canopy",
+    "tags": ["residential"],
+    "featured": false,
+    "stats": {
+      "squareFeet": "4,000 sq ft",
+      "timeline": "5 weeks",
+      "budget": "$$",
+      "satisfaction": "5/5"
+    },
+    "caseStudy": {
+      "problem": "The property had beautiful mature oak and maple trees but the heavily shaded backyard was just bare dirt and struggling grass. The clients wanted a lush garden that would thrive in deep shade and complement the woodland setting.",
+      "approach": "We designed a naturalistic woodland garden using shade-loving natives and adapted plants. We created layered plantings with ferns, hostas, heucheras, and woodland groundcovers. We added a winding mulch path, incorporated natural boulders, and created a small stream feature using existing drainage patterns. We installed subtle uplighting on specimen trees.",
+      "results": "The once-barren space is now a lush, peaceful retreat that feels like a natural forest glade. The plantings have established well and require minimal maintenance. The clients use the space for morning coffee and evening relaxation, saying it feels like having a private forest preserve.",
+      "outcomes": [
+        "Transformed 4,000 sq ft of bare soil into thriving garden",
+        "Created habitat for local birds and beneficial insects",
+        "Utilized existing drainage as water feature",
+        "Achieved year-round interest with varied foliage textures"
+      ],
+      "testimonial": {
+        "quote": "We never thought our shady backyard could look like this. GreenScapes Pro created a magical woodland garden that feels completely natural. It's our favorite place to unwind after work.",
+        "author": "Michael and Karen Foster",
+        "role": "Homeowners"
+      },
+      "beforeAfter": {
+        "before": "/images/project-6.jpg",
+        "after": "/images/project-1.jpg"
+      }
+    },
+    "gallery": [
+      { "url": "/images/project-6.jpg", "alt": "Woodland path through ferns" },
+      { "url": "/images/project-1.jpg", "alt": "Hosta and heuchera combinations" },
+      { "url": "/images/project-2.jpg", "alt": "Natural stream feature" }
+    ]
+  }
+]

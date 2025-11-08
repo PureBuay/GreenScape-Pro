@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "Michael Chen",
+    "role": "Founder & Lead Designer",
+    "bio": "With over 18 years in landscape design, Michael founded GreenScapes Pro to bring sustainable, beautiful landscapes to the Pacific Northwest. His designs have won multiple regional awards and been featured in landscape architecture publications.",
+    "photo": "/images/team-1.jpg",
+    "photoAlt": "Michael Chen, founder and lead designer, standing in a completed garden project",
+    "certifications": ["LEED AP", "Certified Landscape Designer", "ISA Certified Arborist"]
+  },
+  {
+    "id": 2,
+    "name": "Emily Rodriguez",
+    "role": "Senior Horticulturist",
+    "bio": "Emily brings 12 years of expertise in plant science and sustainable horticulture. She specializes in native plant selection and creates planting plans that thrive in our regional climate while supporting local ecosystems and pollinators.",
+    "photo": "/images/team-2.jpg",
+    "photoAlt": "Emily Rodriguez, senior horticulturist, examining native plants in a garden",
+    "certifications": ["Master Gardener", "Native Plant Specialist", "Organic Land Care Professional"]
+  },
+  {
+    "id": 3,
+    "name": "James Patterson",
+    "role": "Installation Manager",
+    "bio": "James has 15 years of hands-on experience bringing landscape designs to life. He leads our installation team with a focus on quality craftsmanship, safety, and client satisfaction. His attention to detail ensures every project exceeds expectations.",
+    "photo": "/images/team-3.jpg",
+    "photoAlt": "James Patterson, installation manager, overseeing a hardscape installation project",
+    "certifications": ["Licensed Landscape Contractor", "Certified Irrigation Designer", "OSHA Safety Certified"]
+  }
+]
